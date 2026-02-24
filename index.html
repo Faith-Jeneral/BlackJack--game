@@ -3,16 +3,28 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>population Counter</title>
+    <title>Document</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <img src="images/pickshoe.avif" alt="">
-    <p>Nike Shoe</p>
-    <button onclick="errorButton()">purchase $149</button>
-    <button onclick="clearButton()">Clear</button>
-    <p id="error"></p>
-    
+    <div id="container">
+      <h1>BlackJack Game</h1>
+      <h3>Enter your card</h3>
+
+      <input type="number" id="firstCard" placeholder="enter your frist card" />
+      <input
+        type="Number"
+        id="secondCard"
+        placeholder="ener your second Card"
+      />
+      <br />
+
+      <button onclick="playButton()">Play</button>
+
+      <p id="sum-el"></p>
+      <p id="message-el"></p>
+    </div>
+
     <script src="main.js"></script>
   </body>
 </html>
